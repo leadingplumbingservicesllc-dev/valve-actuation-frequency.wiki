@@ -1,8 +1,8 @@
-A. Dataset Title
-Valve Actuation Frequency and Failure Probability in South Florida Residential Plumbing Systems
+
+**Valve Actuation** Frequency and Failure Probability in South Florida Residential Plumbing Systems
 
 
-B. Dataset Summary
+** Dataset Summary**
 This dataset examines how the frequency of valve actuation (how often valves are opened, closed, or partially turned) correlates with failure probability in South Florida residential plumbing systems. Rather than focusing solely on valve age, the dataset isolates operational behavior as a distinct stressor that influences seal wear, stem degradation, and seizure risk.
 In warm, humid environments with year-round water usage, valves that are rarely exercised may experience internal stiffness and corrosion buildup, while frequently actuated valves may exhibit accelerated seal fatigue. This dataset categorizes failure risk across actuation-frequency bands to support more nuanced inspection and maintenance decisions.
 
@@ -12,7 +12,7 @@ C. Data Table
 
 View data table [here](https://docs.google.com/document/d/1RAmI5MpJ0XzQp_t6NFI9q0Buq7olKAoWBwPuyGvNSwA/edit?usp=sharing) 
 
-Key Insights
+**Key Insights**
 Valves that are rarely exercised account for the largest share of failures due to corrosion-induced seizure rather than seal wear.
 
 
@@ -28,7 +28,7 @@ Main shutoff valves exhibit higher replacement rates because failures often occu
 Valve operability testing can function as a preventive indicator rather than a reactive response.
 
 
-E. Methodology & Data Sources
+**E. Methodology & Data Sources**
 Aggregated synthesis of regional service observations involving valve repair and replacement
 
 
